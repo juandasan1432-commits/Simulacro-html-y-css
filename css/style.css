@@ -167,13 +167,21 @@ body {
     margin-bottom: var(--space-md);
 }
 
-.brands-slider{
-    border-top: 0.1rem solid var(--border-color);
-    border-bottom: 0.1rem solid var(--border-color);
+.brands-slider {
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 2rem 0;
 }
 
-.brands-track{
+.brands-track {
     display: flex;
     align-items: center;
-    gap: var(--space-sm)
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.brands-track img {
+    width: 180px;
+    height: 40px;
+    object-fit: contain;
 }
